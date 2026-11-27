@@ -18,3 +18,31 @@
 /* Follow media sosial: Instagram saja, WhatsApp tetap di bagian Hubungi Saya */
 .contact-right .socials { justify-content: flex-start; }
 .contact-right .socials .instagram { flex: 0 1 320px; }
+
+
+/* Runner: dinosaurus kecil menghadap ke kanan. */
+.runner-avatar {
+  font-size: 34px;
+  transform: scaleX(-1);
+  transform-origin: center bottom;
+}
+.runner-avatar.manual-jump {
+  transform: scaleX(-1) translateY(-58px) !important;
+}
+
+/* Petunjuk Tebak Angka bertambah setelah setiap tebakan. */
+.number-hints{background:#102747;border:1px solid #31517e;border-radius:10px;padding:12px 15px;margin:12px 0;color:#dceaff}
+.number-hints ol{margin:7px 0 0;padding-left:22px;color:#b9d0ef}
+.number-hints li{margin:4px 0}
+.game-action:disabled,.choice-btn:disabled{opacity:.55;cursor:not-allowed}
+.rps-arena{display:flex;align-items:center;justify-content:space-evenly;gap:12px;margin:18px auto;padding:16px 10px;background:#102747;border:1px solid #31517e;border-radius:14px;max-width:390px}
+.rps-player{display:flex;flex-direction:column;align-items:center;gap:7px;color:#dceaff}
+.rps-hand{font-size:52px;display:inline-block;line-height:1.2}
+.rps-vs{font-weight:1000;color:#8eb7f2}
+.rps-arena.battle .rps-hand{animation:rpsShake .13s linear infinite alternate}
+.rps-arena.reveal .rps-hand{animation:rpsReveal .35s ease-out}
+@keyframes rpsShake{from{transform:translateY(-5px) rotate(-15deg)}to{transform:translateY(5px) rotate(15deg)}}
+@keyframes rpsReveal{0%{transform:scale(.45) rotate(-25deg)}75%{transform:scale(1.18) rotate(8deg)}100%{transform:scale(1) rotate(0)}}
+.runner-person{font-size:42px!important;transform:scaleX(-1)}
+.light-mode .number-hints,.light-mode .rps-arena{background:#edf4ff;color:#162440;border-color:#c2d2eb}
+.light-mode .number-hints ol,.light-mode .rps-player{color:#263e63}
